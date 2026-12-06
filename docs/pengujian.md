@@ -12,6 +12,7 @@ diharapkan, atau Gagal jika tidak sesuai.
 
 ## 1. Tabel Pengujian
 
+[Tabel Pengujian](/docs/)
 
 ## 2. Contoh Perhitungan yang Diharapkan
 Kasus 1 --- Resistor R1

@@ -72,6 +72,7 @@ input menu bukan angka, program menampilkan pesan kesalahan dan meminta
 input kembali. Berdasarkan pilihan, program menjalankan proses tambah,
 tampilkan, sorting, searching, atau perhitungan rangkaian. Menu diulang
 sampai pengguna memilih keluar.
+
 ### 4.2 Pengolahan nilai resistor
 - 3 gelang: gelang pertama dan kedua menjadi digit angka, gelang
   ketiga menjadi pengali, dan toleransi ditetapkan 20%.
@@ -86,6 +87,7 @@ R = (angka1 × 100 + angka2 × 10 + angka3) × pengali
 
 Rumus rentang toleransi: - nilai minimum = R − (R × toleransi / 100) -
 nilai maksimum = R + (R × toleransi / 100)
+
 ### 4.3 Sorting
 Fungsi sorting() membandingkan nilai minimum pada posisi i dengan
 elemen-elemen setelahnya. Jika nilai pada posisi i lebih besar, kedua
@@ -97,12 +99,14 @@ dilakukan setiap kali ditemukan elemen yang lebih kecil. Bentuk ini
 lebih tepat disebut exchange/interchange sort, bukan Selection Sort
 klasik yang memilih satu elemen minimum lalu menukarnya pada akhir
 putaran.
+
 ### 4.4 Searching
 Program menggunakan Linear Search dengan memeriksa nama setiap resistor
 satu per satu. Fungsi strstr() digunakan agar kata kunci dapat cocok
 dengan sebagian nama. Data yang cocok disimpan ke array hasil pencarian.
 Jika tidak ditemukan kecocokan setelah seluruh data diperiksa, program
 menampilkan pesan bahwa resistor tidak ditemukan.
+
 ### 4.5 Perhitungan rangkaian
 - Seri: nilai nominal, minimum, dan maksimum dijumlahkan dari
   seluruh resistor terpilih.
@@ -129,7 +133,9 @@ Array utama resistor[MAX_RESISTOR] menyimpan maksimal 100 data.
 Variabel jumlah mencatat banyaknya resistor yang telah dimasukkan.
 Program juga menggunakan array tambahan untuk menyimpan hasil pencarian
 dan resistor yang dipilih dalam rangkaian.
+
 ## 6. Pembagian Fungsi
+
   **Fungsi**                             **Tugas**
   nilaiWarna()                      Mengubah warna gelang angka menjadi
 digit 0--9.

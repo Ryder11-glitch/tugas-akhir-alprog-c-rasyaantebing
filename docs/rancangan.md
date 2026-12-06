@@ -19,7 +19,7 @@ struct Resistor {
 
 **Keterangan Field**
 
-  - nama char[30] Menyimpan nama resistor.
+  - nama char[30]     : Menyimpan nama resistor.
   - jumlahGelang int  : Menyimpan jumlah gelang warna, yaitu 3, 4, 5, atau 6.
   - nilai double      : Menyimpan nilai hambatan nominal dalam Ohm.
   - toleransi double  : Menyimpan persentase toleransi resistor.

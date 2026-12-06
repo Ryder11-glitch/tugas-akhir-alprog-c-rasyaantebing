@@ -3,7 +3,7 @@
 
 ## 1. Penggunaan AI dalam Pengerjaan Tugas
 
-Saya menggunakan AI (ChatGPT) sebagai alat bantu belajar dan pendamping selama proses pengerjaan proyek Program Hitung Resistor menggunakan bahasa C.
+Pada projek kali ini saya menyadari bahwa saya tidak bisa mengerjakan hal ini sendiri karena keterbatasan ilmu saya maka dari itu saya menggunakan AI (CGPT) Sebagai Assisten pendamping saya selama mengerjakan projek ini. Jika tidak, akan susah sekali dan pastinya membutuhkan waktu yang sangat lama untuk menyelesaikan projek ini.
 
 Bantuan AI yang saya gunakan meliputi:
 - Memahami instruksi dan persyaratan tugas.
@@ -59,3 +59,4 @@ Cara yang saya lakukan untuk memeriksa hasil bantuan AI adalah:
 Akibat keterbatasan ilmu saya, AI menjadi alat yang sangat saya andalkan pada saat pengerjaan projek ini.
 Projek ini pastinya tidak akan benar-benar selesai jika AI tidak membimbingku selama projek ini berjalan.
 
+Banyak hal yang saya pelajari dari AI selama pengerjaan projek ini seperti hubungan antara struct, array, dan fungsi kemudian getchar
