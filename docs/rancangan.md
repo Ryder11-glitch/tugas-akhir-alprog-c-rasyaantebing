@@ -1,11 +1,11 @@
-# Rancangan
+# Rancangan Program
 
-*Program Hitung Resistor*
+Rancangan program merupakan gambaran mengenai struktur, alur kerja, dan komponen yang digunakan dalam pembuatan Program Hitung Resistor. Program ini dibuat menggunakan bahasa C dengan tujuan membantu pengguna menghitung nilai hambatan resistor berdasarkan kode warna gelang serta menghitung hambatan pada rangkaian seri dan paralel.
 
-# 1. Struct
+## 1. Struct
 Program menggunakan struct Resistor untuk mengelompokkan data setiap
 resistor.
-
+```bash
 struct Resistor {
     char nama[30];
     int jumlahGelang;
@@ -13,93 +13,95 @@ struct Resistor {
     double toleransi;
     double nilaiMin;
     double nilaiMaks;
+    int koefisienSuhu;
 };
+```
 
-# Keterangan field:
-  *Field Tipe data Fungsi*
+**Keterangan Field**
 
-  `nama char[30] Menyimpan nama resistor.`
-  `jumlahGelang int Menyimpan jumlah gelang warna, yaitu 3, 4, 5, atau 6.`
-  `nilai double Menyimpan nilai hambatan nominal dalam Ohm.`
-  `toleransi double Menyimpan persentase toleransi resistor.`
-  `nilaiMin double Menyimpan nilai hambatan minimum.`
-  `nilaiMaks double Menyimpan nilai hambatan maksimum.`
+  - nama char[30] Menyimpan nama resistor.
+  - jumlahGelang int  : Menyimpan jumlah gelang warna, yaitu 3, 4, 5, atau 6.
+  - nilai double      : Menyimpan nilai hambatan nominal dalam Ohm.
+  - toleransi double  : Menyimpan persentase toleransi resistor.
+  - nilaiMin double   : Menyimpan nilai hambatan minimum.
+  - nilaiMaks double  : Menyimpan nilai hambatan maksimum.
+  - koefisienSuhu int : Menyimpan nilai temperatur.
 
 *Catatan: Data warna gelang tidak menjadi field di dalam struct.*
 *Warna gelang disimpan sementara pada array lokal warna[6][20] di dalam*
 *fungsi hitungResistor(), kemudian hasil perhitungannya disimpan ke*
 *dalam struct.*
 
-# 2. Array dan Kapasitas
+## 2. Array dan Kapasitas
 
 Array utama dideklarasikan pada fungsi main():
 
-*struct Resistor resistor[MAX_RESISTOR];*
-*int jumlah = 0;*
+struct Resistor resistor[MAX_RESISTOR];
+int jumlah = 0;
 
-`- MAX_RESISTOR bernilai 100, sehingga kapasitas maksimal data adalah 100 resistor.`
-`- resistor[] menyimpan kumpulan data resistor.`
-`- jumlah menyimpan banyaknya data resistor yang sudah dimasukkan.`
-`- Array hasilCari[] digunakan untuk menampung data yang cocok saat pencarian.`
-`- Array terpilih[] digunakan untuk menampung resistor yang dipilih dalam perhitungan rangkaian.`
-`- Data disimpan di memori selama program berjalan dan belum disimpan. secara permanen ke file.`
+- MAX_RESISTOR bernilai 100, sehingga kapasitas maksimal data adalah 100 resistor.
+- resistor[] menyimpan kumpulan data resistor.
+- jumlah menyimpan banyaknya data resistor yang sudah dimasukkan.
+- Array hasilCari[] digunakan untuk menampung data yang cocok saat pencarian.
+- Array terpilih[] digunakan untuk menampung resistor yang dipilih dalam perhitungan rangkaian.
+- Data disimpan di memori selama program berjalan dan belum disimpan. secara permanen ke file.
 
-# 3. Daftar Fungsi
-  Fungsi                                       Tugas
-  bacaInteger()                          Membaca input angka dengan
-fgets() dan strtol(), serta
-mengulang jika input bukan angka
-yang valid.
+## 3. Daftar Fungsi
+  **Fungsi dan Tugas**
+ - bacaInteger() Membaca input angka dengan fgets() dan strtol(),
+ serta mengulang jika input bukan angka yang valid.
 
-  bacaTeks()                        Membaca teks, membuang karakter
-akhir baris, dan menolak input
-kosong.
+ - bacaTeks() Membaca teks, membuang karakter
+ akhir baris, dan menolak input kosong.
 
-  nilaiWarna()                      Mengubah warna gelang angka menjadi
-digit 0 sampai 9.
+ - nilaiWarna() Mengubah warna gelang
+ angka menjadi digit 0 sampai 9.
 
-  nilaiToleransi()                  Mengubah warna gelang toleransi
-menjadi persentase toleransi.
+ - nilaiToleransi() Mengubah warna gelang
+ toleransi menjadi persentase toleransi.
 
-  multiplier()                      Mengubah warna gelang pengali
-menjadi faktor pengali.
+ - nilaiKoefisienSuhu() Mengubah warna gelang
+ suhu menjadi nilai temperatur.
 
-  hitungResistor()                  Meminta warna gelang dan menghitung
-nilai hambatan sesuai jumlah
-gelang.
+ - multiplier() Mengubah warna gelang pengali
+ menjadi faktor pengali.
 
-  hitungRentang()                   Menghitung nilai minimum dan
-maksimum berdasarkan toleransi.
+ - hitungResistor() Meminta warna gelang dan menghitung
+ nilai hambatan sesuai jumlah gelang.
 
-  namaSudahAda()                    Memeriksa apakah nama resistor
-sudah tersimpan.
+ - hitungRentang() Menghitung nilai minimum dan
+ maksimum berdasarkan toleransi.
 
-  tampilkan()                       Menampilkan seluruh data resistor.
+ - namaSudahAda() Memeriksa apakah nama
+ resistor sudah tersimpan.
 
-  tampilkanSatu()                   Menampilkan ringkasan satu data
-resistor.
+ - tampilkan() Menampilkan seluruh data resistor.
 
-  sorting()                         Mengurutkan resistor berdasarkan
-nilai minimum dari kecil ke besar.
+ - tampilkanSatu() Menampilkan ringkasan
+ satu data resistor.
 
-  cariNama()                        Melakukan Linear Search berdasarkan
-sebagian teks nama menggunakan
-strstr().
+ - sorting() Mengurutkan resistor berdasarkan
+ nilai minimum dari kecil ke besar.
 
-  sudahDipilih()                    Memeriksa apakah resistor sudah
-dipilih dalam rangkaian.
+ - cariNama()   Melakukan Linear Search berdasarkan
+ sebagian teks nama menggunakan strstr().
 
-  pilihResistor()                   Mencari resistor, menampilkan hasil
-yang cocok, dan memasukkan pilihan
-ke array terpilih[].
+ - sudahDipilih() Memeriksa apakah resistor sudah
+ dipilih dalam rangkaian.
 
-  rangkaian()                       Mengelola pemilihan resistor dan
-menghitung rangkaian seri atau
-paralel.
-main()                            Mengatur menu utama dan menjalankan
-fungsi sesuai pilihan pengguna.
-4. Pseudocode Menu Utama
-MULAI
+ - pilihResistor()  Mencari resistor, menampilkan hasil
+ yang cocok, dan memasukkan pilihan ke array terpilih[].
+
+ - rangkaian() Mengelola pemilihan resistor dan
+ menghitung rangkaian seri atau paralel.
+
+ - main() Mengatur menu utama dan menjalankan
+ fungsi sesuai pilihan pengguna.
+
+## 4. Pseudocode Menu Utama
+
+    MULAI 
+    
     Buat array resistor dengan kapasitas 100
     jumlah = 0
 
@@ -130,9 +132,13 @@ MULAI
             Tampilkan pesan pilihan tidak valid
 
     SELAMA pilihan bukan 6
-SELESAI
-5. Pseudocode Tambah Resistor dan Perhitungan
-PROSEDUR TAMBAH RESISTOR
+
+    SELESAI
+
+
+## 5. Pseudocode Tambah Resistor dan Perhitungan
+**PROSEDUR TAMBAH RESISTOR**
+
     JIKA jumlah >= MAX_RESISTOR
         Tampilkan "Penyimpanan penuh"
         KEMBALI
@@ -170,23 +176,37 @@ PROSEDUR TAMBAH RESISTOR
 
     jumlah = jumlah + 1
     Tampilkan hasil perhitungan
-SELESAI
-Rumus perhitungan
-Untuk resistor 3 dan 4 gelang:
+
+    SELESAI
+
+**Rumus Perhitungan**
+
+- Untuk resistor 3 dan 4 gelang:
+
 Nilai = (digit pertama × 10 + digit kedua) × pengali
-Untuk resistor 5 dan 6 gelang:
+
+- Untuk resistor 5 dan 6 gelang:
+
 Nilai = (digit pertama × 100
        + digit kedua × 10
        + digit ketiga) × pengali
-Rentang toleransi:
-Nilai minimum = Nilai - (Nilai × Toleransi / 100)
-Nilai maksimum = Nilai + (Nilai × Toleransi / 100)
-Ketentuan pada kode: - 3 gelang: toleransi ditetapkan 20%. - 4 gelang:
-gelang keempat menentukan toleransi. - 5 gelang: gelang kelima
-menentukan toleransi. - 6 gelang: gelang keenam diminta sebagai
-koefisien suhu, tetapi belum digunakan dalam perhitungan nilai.
-6. Pseudocode Sorting
-PROSEDUR SORTING
+
+**Rentang toleransi:**
+
+- Nilai minimum = Nilai - (Nilai × Toleransi / 100)
+
+- Nilai maksimum = Nilai + (Nilai × Toleransi / 100)
+
+**Ketentuan pada kode**
+
+- 3 Gelang : Toleransi ditetapkan 20%.
+- 4 Gelang : Gelang keempat menentukan toleransi.
+- 5 Gelang : Gelang kelima menentukan toleransi.
+- 6 Gelang : Gelang keenam diminta sebagai koefisien suhu, tetapi belum digunakan dalam perhitungan nilai.
+
+## 6. Pseudocode Sorting
+**PROSEDUR SORTING**
+
     UNTUK i dari 0 sampai jumlah - 2
         UNTUK j dari i + 1 sampai jumlah - 1
             JIKA resistor[i].nilaiMin > resistor[j].nilaiMin
@@ -196,12 +216,16 @@ PROSEDUR SORTING
     AKHIR UNTUK
 
     Tampilkan pesan data berhasil diurutkan
-SELESAI
+
+    SELESAI
+
 Sorting membandingkan nilaiMin setiap resistor dan menukar data
 apabila urutannya belum menaik. Berdasarkan bentuk pertukaran pada kode,
 algoritma ini termasuk Exchange/Interchange Sort.
-7. Pseudocode Searching
-FUNGSI CARI NAMA
+
+## 7. Pseudocode Searching
+**FUNGSI CARI NAMA**
+
     ditemukan = 0
 
     UNTUK setiap resistor dari awal sampai jumlah - 1
@@ -212,12 +236,15 @@ FUNGSI CARI NAMA
     AKHIR UNTUK
 
     KEMBALIKAN ditemukan
-SELESAI
+
+    SELESAI
+
 Pencarian menggunakan Linear Search karena setiap data diperiksa satu
 per satu. Fungsi strstr() memungkinkan pencarian berdasarkan sebagian
 teks nama.
-8. Pseudocode Perhitungan Rangkaian
-PROSEDUR RANGKAIAN
+
+## 8. Pseudocode Perhitungan Rangkaian
+**PROSEDUR RANGKAIAN**
     JIKA jumlah = 0
         Tampilkan "Belum ada resistor"
         KEMBALI
@@ -260,8 +287,32 @@ PROSEDUR RANGKAIAN
     AKHIR JIKA
 
     Tampilkan hasil rangkaian
-SELESAI
-9. Kendala dan Perbaikan
+
+    SELESAI
+
+**Rumus Perhitungan Rangkaian**
+
+Program menyediakan dua jenis perhitungan rangkaian resistor, yaitu:
+
+**A. Rangkaian Seri**
+
+Perhitungan dilakukan dengan menjumlahkan seluruh nilai hambatan resistor.
+
+Rumus:
+
+Rtotal = R1 + R2 + R3 + ...
+
+**B. Rangkaian Paralel**
+
+Perhitungan dilakukan dengan menjumlahkan kebalikan dari setiap nilai hambatan resistor.
+
+Rumus:
+
+1/Rtotal = 1/R1 + 1/R2 + 1/R3 + ...
+
+Hasil perhitungan digunakan untuk mengetahui total hambatan dari resistor yang dipilih.
+
+## 9. Kendala dan Perbaikan
   Kendala                 Penyebab                Perbaikan pada program
   Program dapat gagal     Pembacaan angka dengan  Menggunakan
 membaca pilihan ketika  scanf() dapat gagal   bacaInteger() yang
@@ -289,8 +340,9 @@ lebih dari satu kali    tersendiri.             sudahDipilih()
 dalam satu rangkaian.                           sebelum memasukkan
 resistor ke array
 terpilih[].
-10. Ringkasan Rancangan
-Program dirancang menggunakan bahasa C dengan struct Resistor sebagai
+
+## 10. Ringkasan Rancangan  
+   Program dirancang menggunakan bahasa C dengan struct Resistor sebagai
 bentuk data utama dan array berkapasitas maksimal 100 data.
 Fungsi-fungsi dipisahkan berdasarkan tugas, mulai dari pembacaan input,
 konversi warna, perhitungan nilai resistor, pengelolaan data, sorting,

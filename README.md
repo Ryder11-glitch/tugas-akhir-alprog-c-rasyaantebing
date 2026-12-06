@@ -1,31 +1,29 @@
-# tugas-akhir-alprog-c-rasyaantebing
-
 # Pengelola Data Resistor: Menyimpan dan Membaca Kode Warna serta Menghitung Rangkaian Seri dan Paralel
 
-Nama: Muhammad Rasya Antebing Mame | Kelas: MKB'26 1B
+**Nama: Muhammad Rasya Antebing Mame**
 
-# Deskripsi Proyek
+**Kelas: 1B**
+
+## 1. Deskripsi Proyek
 Program Hitung Resistor adalah aplikasi berbasis bahasa C untuk
 menghitung nilai hambatan resistor berdasarkan kode warna gelang.
 Program juga menyediakan fitur untuk menyimpan dan mengelola beberapa
 data resistor, mencari dan mengurutkan data, serta menghitung nilai
 hambatan gabungan pada rangkaian seri dan paralel.
 
-# Ringkasan Masalah, Calon Pengguna, Batasan, Solusi
+## 2. Ringkasan Masalah, Calon Pengguna, Batasan, Solusi
 
-*Masalah*
+### 2.1 Masalah
 Perhitungan nilai resistor dari kode warna gelang dan perhitungan
 hambatan gabungan dapat dilakukan secara manual. Proses tersebut
 berpotensi memerlukan waktu lebih lama dan menimbulkan kesalahan
 perhitungan apabila pengguna kurang teliti.
 
-*Calon pengguna*
-- Mahasiswa atau pelajar yang sedang mempelajari dasar elektronika.
-- Pengguna yang ingin berlatih membaca kode warna resistor.
-- Pengguna yang ingin mencoba perhitungan dasar rangkaian resistor
-  seri dan paralel.
+### 2.2 Calon pengguna
 
-*Batasan*
+Seluruh teknisi yang mempunyai keperluan terhadap resistor.
+
+### 2.3 Batasan
 - Data disimpan sementara di dalam array selama program berjalan;
   program belum menyimpan data ke file.
 - Kapasitas penyimpanan maksimal adalah 100 resistor.
@@ -40,15 +38,18 @@ perhitungan apabila pengguna kurang teliti.
   hambatan.
 - Program menghitung rangkaian seri dan paralel; fitur rangkaian lain
   belum tersedia.
+- Tidak dapat mengedit dan menghapus resistor yang telah diinput.
+- Sorting hanya bisa dari min ke maks tidak bisa diubah sebaliknya.
 
-*Solusi*
+
+### 2.4 Solusi
 Program menerima jumlah gelang dan warna gelang resistor, kemudian
 menghitung nilai hambatan, toleransi, nilai minimum, dan nilai maksimum.
 Data resistor dapat ditampilkan, diurutkan, dan dicari berdasarkan nama.
 Beberapa resistor juga dapat dipilih untuk dihitung sebagai rangkaian
 seri atau paralel.
 
-# Fitur Program
+## 3. Fitur Program
 
 1. Tambah resistor --- memasukkan nama, jumlah gelang, dan warna
    gelang; program menghitung nilai hambatan serta rentang
@@ -64,7 +65,7 @@ seri atau paralel.
    minimum dan maksimum.
 6. Keluar --- mengakhiri program.
 
-## Struktur Data dan Pemetaan Fungsi
+## 4. Struktur Data dan Pemetaan Fungsi
 Struktur data
 Program menggunakan struct Resistor untuk mengelompokkan informasi
 setiap resistor, yaitu:
@@ -75,11 +76,13 @@ setiap resistor, yaitu:
 - toleransi: persentase toleransi.
 - nilaiMin: batas nilai hambatan minimum.
 - nilaiMaks: batas nilai hambatan maksimum.
+- int koefisienSuhu: nilai temperatur.
 Array resistor[MAX_RESISTOR] digunakan untuk menyimpan maksimal 100
 data resistor.
 
-## Pemetaan fungsi
-  Fungsi / bagian                     Kegunaan
+## 5. Pemetaan fungsi
+  **Fungsi / bagian**                               **Kegunaan**
+
   nilaiWarna()                      Mengubah warna gelang angka menjadi
 nilai digit 0--9.
 
@@ -136,8 +139,9 @@ Algoritma utama
 - Rangkaian paralel menghitung kebalikan dari jumlah kebalikan
   nilai hambatan masing-masing resistor.
 
-  ## Struktur Folder Proyek
+## 6. Struktur Folder Proyek
 
+```bash
   tugas-akhir-alprogc/
 ├── README.md
 ├── src/
@@ -152,16 +156,17 @@ Algoritma utama
 ├── data/
 │   └── contoh-data.txt
 └── .gitignore
+```
 
-## Compiler, Kompilasi, dan Cara Menjalankan
-Lingkungan
+## 7. Compiler, Kompilasi, dan Cara Menjalankan
 - Bahasa: C
-- Compiler yang dapat digunakan: GCC
-- Sistem operasi: Windows, Linux, atau macOS yang memiliki compiler C.
+- Compiler yang dapat digunakan: GCC (MinGW-w64 / TDM-GCC).
+- Sistem operasi: Windows 11, Linux, atau macOS yang memiliki compiler C.
 
 
-## Kompilasi dengan GCC
+## 8. Kompilasi dengan GCC
 Jalankan perintah berikut dari folder utama proyek:
+```bash
 gcc src/main.c -o hitung_resistor
 Jika menggunakan Windows:
 gcc src/main.c -o hitung_resistor.exe
@@ -170,10 +175,11 @@ Linux/macOS:
 ./hitung_resistor
 Windows:
 hitung_resistor.exe
+```
 Jika file sumber berada langsung di folder utama, sesuaikan perintah
 kompilasi, misalnya gcc main.c -o hitung_resistor.
 
-*Contoh penggunaan*
+*Contoh penggunaan* 
 1. Jalankan program.
 2. Pilih menu 1 untuk menambahkan resistor.
 3. Masukkan nama resistor, misalnya R1.
@@ -189,15 +195,15 @@ kompilasi, misalnya gcc main.c -o hitung_resistor.
    rangkaian 1 (seri) atau 2 (paralel).
 9. Pilih menu 6 untuk keluar.
 
-## Pengujian
+## 9. Pengujian
 Pengujian berikut merupakan skenario yang perlu dijalankan pada program.
 Kolom hasil aktual dan status harus diisi berdasarkan hasil pengujian
 langsung, bukan berdasarkan perkiraan.
             No. Skenario /    Hasil yang     Hasil aktual  Status
                 input         diharapkan                   
 
-              1 Tambahkan     Program        Isi setelah   Belum diuji
-                resistor 4    menghitung     pengujian.    
+              1 Tambahkan     Program        Sesuai       Sudah diuji
+                resistor 4    menghitung     Harapan    
                 gelang: `R1`, nilai nominal                
                 `kuning`,     4.700 Ohm,                   
                 `ungu`,       toleransi ±5%,               
@@ -206,8 +212,8 @@ langsung, bukan berdasarkan perkiraan.
                               maksimum 4.935               
                               Ohm.                         
 
-              2 Pilih menu    Program        Isi setelah   Belum diuji
-                tampilkan     menampilkan    pengujian.    
+              2 Pilih menu    Program        Sesuai       Sudah diuji
+                tampilkan     menampilkan    Harapan    
                 ketika belum  pesan bahwa                  
                 ada resistor. belum ada                    
                               resistor dan                 
@@ -218,21 +224,21 @@ langsung, bukan berdasarkan perkiraan.
                               terlebih                     
                               dahulu.                      
 
-              3 Tambahkan     Data resistor  Isi setelah   Belum diuji
-                resistor      yang cocok     pengujian.    
+              3 Tambahkan     Data resistor  Sesuai       Sudah diuji
+                resistor      yang cocok     Harapan    
                 bernama `R1`, ditampilkan.                 
                 lalu cari                                  
                 `R1`.                                      
 
-              4 Cari nama     Program        Isi setelah   Belum diuji
-                yang tidak    menampilkan    pengujian.    
+              4 Cari nama     Program        Sesuai       Sudah diuji
+                yang tidak    menampilkan    Harapan    
                 terdapat      pesan resistor               
                 dalam data,   tidak                        
                 misalnya      ditemukan.                   
                 `R99`.                                     
 
-              5 Tambahkan     Data diurutkan Isi setelah   Belum diuji
-                beberapa      berdasarkan    pengujian.    
+              5 Tambahkan     Data diurutkan Sesuai   Sudah diuji
+                beberapa      berdasarkan    Harapan    
                 resistor      nilai minimum                
                 dengan nilai  dari terkecil                
                 minimum       ke terbesar.                 
@@ -241,47 +247,49 @@ langsung, bukan berdasarkan perkiraan.
                 pilih menu                                 
                 sorting.                                   
 
-              6 Masukkan      Program        Isi setelah   Belum diuji
-                huruf ketika  menampilkan    pengujian.    
+              6 Masukkan      Program        Sesuai    Sudah diuji
+                huruf ketika  menampilkan    Harapan    
                 program       pesan bahwa                  
                 meminta       input harus                  
                 pilihan menu  berupa angka                 
                 atau jumlah   dan meminta                  
                 gelang.       input kembali.               
 
-              7 Masukkan      Program        Isi setelah   Belum diuji
-                jumlah gelang menolak jumlah pengujian.    
+              7 Masukkan      Program        Sesuai    Sudah diuji
+                jumlah gelang menolak jumlah Harapan    
                 selain 3, 4,  gelang dan                   
                 5, atau 6.    meminta input                
                               ulang.                       
 
-              8 Masukkan      Program        Isi setelah   Belum diuji
-                warna gelang  menampilkan    pengujian.    
+              8 Masukkan      Program        Sesuai    Sudah diuji
+                warna gelang  menampilkan    Harapan    
                 yang tidak    pesan warna                  
                 dikenali.     tidak valid                  
                               dan meminta                  
                               warna diinput                
                               kembali.                     
 
-              9 Pilih menu    Program        Isi setelah   Belum diuji
-                rangkaian     menampilkan    pengujian.    
+              9 Pilih menu    Program        Sesuai    Sudah diuji
+                rangkaian     menampilkan    Harapan    
                 ketika belum  pesan bahwa                  
                 ada resistor. belum ada                    
                               resistor.                    
 
-             10 Pilih kurang  Program        Isi setelah   Belum diuji
-                dari dua      menampilkan    pengujian.    
+             10 Pilih kurang  Program        Sesuai    Sudah diuji
+                dari dua      menampilkan    Harapan    
                 resistor      pesan bahwa                  
                 untuk         minimal dua                  
                 rangkaian.    resistor                     
                               diperlukan.                  
 
-*Contoh pemeriksaan perhitungan*
+**Contoh pemeriksaan perhitungan**
+
 Untuk input 4 gelang kuning, ungu, merah, emas:
 - Digit pertama: kuning = 4.
 - Digit kedua: ungu = 7.
 - Pengali merah = 100.
 - Toleransi emas = 5%.
+
 Nilai nominal:
 
 47 × 100 = 4.700 Ohm
@@ -293,37 +301,38 @@ Nilai minimum:
 Nilai maksimum:
 
 4.700 + (4.700 × 5 / 100) = 4.935 Ohm
-7. Dokumentasi dan Tautan Pendukung
-Lengkapi tautan berikut setelah berkas dan video tersedia.
-- Usulan masalah: docs/usulan-masalah.md
-- Rancangan: docs/rancangan.md
-- Laporan: docs/laporan.md
-- Pengujian: docs/pengujian.md
-- Catatan proses: docs/catatan-proses.md
-- Penggunaan AI: docs/penggunaan-ai.md
-- Video presentasi: \(Masukkan tautan video di sini\)
-8. Keterbatasan dan Pengembangan
 
-*Keterbatasan program saat ini:*
-1. Data resistor belum disimpan secara permanen dan akan hilang ketika
-   program ditutup.
-2. Nama resistor hanya dapat dimasukkan tanpa spasi.
-3. Koefisien suhu pada gelang keenam belum digunakan dalam perhitungan.
-4. Validasi input angka belum diterapkan pada seluruh bagian program,
-   misalnya input pilihan jenis rangkaian dan pilihan nomor resistor.
-5. Program belum menyediakan fitur mengubah atau menghapus data
-   resistor.
+## 10. Dokumentasi dan Tautan Pendukung 
+
+Lengkapi tautan berikut setelah berkas dan video tersedia.
+* [Usulan masalah](docs/usulan-masalah.md)
+* [Rancangan](docs/rancangan.md)
+* [Laporan](docs/laporan.md)
+* [Pengujian](docs/pengujian.md)
+* [Catatan proses](docs/catatan-proses.md)
+* [Penggunaan AI](docs/penggunaan-ai.md)
+* [Video presentasi](Masukkan tautan video di sini\)
+
+
+## 11. Keterbatasan dan Pengembangan
+
+**Keterbatasan program saat ini :**
+1. Program hanya dapat dijalankan melalui terminal atau Command Prompt menggunakan bahasa C.
+2. Perhitungan nilai resistor hanya berdasarkan kode warna gelang resistor dengan jumlah 3, 4, 5, dan 6 gelang.
+3. Warna gelang resistor harus dimasukkan secara manual oleh pengguna sesuai pilihan warna yang tersedia pada program.
+4. Program hanya menghitung nilai hambatan nominal, toleransi, nilai minimum, dan nilai maksimum resistor.
+5. Perhitungan rangkaian hanya mencakup rangkaian seri dan paralel.
+6. Data resistor yang dapat disimpan dibatasi maksimal 100 data dalam satu kali program berjalan.
+7. Data resistor hanya disimpan sementara di dalam array dan akan hilang ketika program ditutup.
+8. Fitur searching hanya digunakan untuk mencari resistor berdasarkan nama yang telah disimpan.
+9. Fitur sorting hanya digunakan untuk mengurutkan resistor berdasarkan nilai hambatan minimum dari yang terkecil hingga terbesar.
+10. Program tidak terhubung dengan database, internet, maupun perangkat keras pengukur resistor secara langsung.
+11. Tidak dapat mengedit dan menghapus resistor yang telah diinput.
+
 Pengembangan selanjutnya dapat mencakup penyimpanan data ke file,
 validasi input yang lebih menyeluruh, penggunaan koefisien suhu, serta
 fitur edit dan hapus data.
-9. Sumber dan Pernyataan Penggunaan AI
-Sumber kode utama: kode program C yang dikembangkan untuk proyek ini.
 
-Sumber belajar/pustaka tambahan: \(Cantumkan sumber yang benar-benar
-digunakan, jika ada.\)
-
-Penggunaan AI: AI digunakan untuk membantu memahami konsep dan alur
-program, meninjau kode, serta menyusun dokumentasi. Hasil bantuan AI
-diperiksa kembali dengan mempelajari kode dan menjalankan pengujian
-program. Bagian yang dibantu AI dan cara pemeriksaan dapat dijelaskan
-lebih rinci pada docs/penggunaan-ai.md.
+## 12. Sumber Pustaka / Kode yang Digunakan
+`<stdio.h>` (Pustaka standar bahasa C untuk operasi input dan output).
+`<sring.h>` (library bawaan bahasa C yang berisi kumpulan fungsi untuk mengolah teks atau string).
