@@ -1,7 +1,5 @@
 # Usulan Masalah Program 
 
-
- 
 ## Masalah dan Pengguna 
 
 Teman kelasku suka membuat project elektronika. Selama ini dia menghitung kode warna resistor lewat web namun temanku selalu terkendala jaringan dirumahnya dan jika menghitungnya secara manual temanku terkadang suka kesulitan dalam menjumlahkanya dan juga menghitung manual terkadang suka salah dan memakan waktu yang sangat lama.
