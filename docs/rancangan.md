@@ -311,41 +311,35 @@ Rumus:
 1/Rtotal = 1/R1 + 1/R2 + 1/R3 + ...
 
 Hasil perhitungan digunakan untuk mengetahui total hambatan dari resistor yang dipilih.
-
+  
 ## 9. Kendala dan Perbaikan
-  Kendala                 Penyebab                Perbaikan pada program
-  Program dapat gagal     Pembacaan angka dengan  Menggunakan
-membaca pilihan ketika  scanf() dapat gagal   bacaInteger() yang
-pengguna memasukkan     ketika input bukan      membaca satu baris
-huruf pada input angka. angka dan meninggalkan  dengan fgets(),
-karakter di buffer.     mengubahnya memakai
-strtol(), lalu
-mengulang jika format
-tidak valid.
 
-  Input teks dapat kosong Pengguna dapat menekan  Menggunakan
-atau terlalu panjang.   Enter tanpa memasukkan  bacaTeks() untuk
-teks atau memasukkan    menolak input kosong
-teks melebihi kapasitas dan membuang sisa
-array.                  karakter jika buffer
-penuh.
+Selama proses pengembangan program, terdapat beberapa kendala yang ditemukan. Berikut kendala, penyebab, dan solusi yang diterapkan untuk mengatasinya.
 
-  Nama resistor dapat     Data baru dapat         Memeriksa nama
-dimasukkan lebih dari   memiliki nama yang sama menggunakan
-satu kali.              dengan data sebelumnya. namaSudahAda()
-sebelum menyimpan data.
-Pengguna dapat memilih  Data pilihan rangkaian  Memeriksa nama
-resistor yang sama      disimpan dalam array    menggunakan
-lebih dari satu kali    tersendiri.             sudahDipilih()
-dalam satu rangkaian.                           sebelum memasukkan
-resistor ke array
-terpilih[].
+### 9.1 Kesalahan Input Menu
 
-## 10. Ringkasan Rancangan  
-   Program dirancang menggunakan bahasa C dengan struct Resistor sebagai
-bentuk data utama dan array berkapasitas maksimal 100 data.
-Fungsi-fungsi dipisahkan berdasarkan tugas, mulai dari pembacaan input,
-konversi warna, perhitungan nilai resistor, pengelolaan data, sorting,
-searching, hingga perhitungan rangkaian. Pemisahan tersebut membuat alur
-program lebih terstruktur dan memudahkan pemeriksaan maupun pengembangan
-kode.
+- **Kendala:** Program dapat gagal membaca pilihan ketika pengguna memasukkan huruf pada input angka.
+- **Penyebab:** Penggunaan `scanf()` dapat gagal ketika input bukan angka dan meninggalkan karakter di buffer.
+- **Perbaikan:** Menggunakan fungsi `bacaInteger()` yang membaca satu baris dengan `fgets()`, kemudian mengubahnya menggunakan `strtol()`. Program akan meminta input ulang jika format tidak valid.
+
+### 9.2 Input Teks Kosong atau Terlalu Panjang
+
+- **Kendala:** Pengguna dapat menekan Enter tanpa memasukkan teks atau memasukkan teks melebihi kapasitas array.
+- **Penyebab:** Input teks tidak memiliki pemeriksaan yang cukup terhadap panjang dan kekosongan data.
+- **Perbaikan:** Menggunakan fungsi `bacaTeks()` untuk menolak input kosong dan membuang sisa karakter jika buffer penuh.
+
+### 9.3 Nama Resistor Duplikat
+
+- **Kendala:** Nama resistor dapat dimasukkan lebih dari satu kali.
+- **Penyebab:** Data baru dapat memiliki nama yang sama dengan data sebelumnya.
+- **Perbaikan:** Memeriksa nama menggunakan fungsi `namaSudahAda()` sebelum menyimpan data agar setiap resistor memiliki nama yang berbeda.
+
+### 9.4 Pemilihan Resistor yang Sama dalam Satu Rangkaian
+
+- **Kendala:** Pengguna dapat memilih resistor yang sama lebih dari satu kali dalam satu rangkaian.
+- **Penyebab:** Data pilihan rangkaian disimpan dalam array tersendiri.
+- **Perbaikan:** Memeriksa nama resistor yang sama menggunakan fungsi `sudahDipilih()` sebelum memasukkan resistor ke dalam array `terpilih[]`.
+
+## 10. Ringkasan Rancangan
+
+Program dirancang menggunakan bahasa C dengan `struct Resistor` sebagai bentuk data utama dan array untuk menyimpan data resistor. Fungsi-fungsi dipisahkan berdasarkan tugasnya, mulai dari pembacaan input, konversi warna, perhitungan nilai resistor, pengelolaan data, sorting, searching, hingga perhitungan rangkaian. Pemisahan tersebut membuat alur program lebih terstruktur dan memudahkan proses pemeriksaan maupun pengembangan kode.

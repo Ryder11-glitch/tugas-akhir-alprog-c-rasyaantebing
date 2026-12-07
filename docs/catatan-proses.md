@@ -3,7 +3,7 @@
 
 **Keputusan :**
 
-Aku mendengar curhatan dari temenku yang berpengalaman dalam dunia perelektronikaan disitu aku teringat untuk membuat program yang dapat mempermudah pekerjaanya yaitu membuat program yang dapat menghitung warna kode resistor dan dapat menyimpannya kemudian dapat menghitung rangkaian seri dan paralel secara real time serta tanpa menggunakan internet.
+Pada saat praktikum elektronika di lab MKB, disitu saya beserta timku sedang mengukur nilai resistor secara manual menghitung lewat kode warna dan dengan multimeter. Pada saat ini aku teringat bahwa kenapa tidak aku buat saja program berbasis terminal yang dapat membaca kode warna resistor.Disinilah aku mendapat ide untuk membuat program ini.
 
 
 **Kendala   :**
@@ -67,7 +67,7 @@ AI menyuruhku untuk menggunakan kode resistor[i].nama agar dapat terhubung ke st
 
 Pada hari ini aku membuat banyak fungsi untuk menambah fitur agar programku bisa lebih informatif dan nyaman digunakan oleh user, seperti fungsi sorting, searching, menampilkan resistor ketika resistor telah diinput dll dan seperti biasanya juga AI membantuku untuk memperbaiki kode-kode ku yang tidak sesuai logika pemrograman hal ini membuatku semakin belajar juga bahwa kemampuanku di dalam dunia percodingan itu masih sangat kurang
 
-## Rabu, 2 Des 2026 : Mengonekanisasi akun Github ke VS-CODE
+## Rabu, 2 Des 2026 : Tahap Mengonekanisasi akun Github ke VS-CODE
 
 **Keputusan :**
 
@@ -84,7 +84,7 @@ Aku mengalami banyak kendala pada saat mengonekannya ke VS-CODE
 Aku menanyakan kepada teman-temanku yang telah berhasil mengonekkanya ke VS-CODE.
 
 
-## Jumat, 4 Des 2026 : Pengisian File Github 1
+## Jumat, 4 Des 2026 : Tahap Pengisian File Github 1
 
 **Keputusan :**
 
@@ -115,7 +115,7 @@ Pada saat ini kemampuan logika pemrogramanku sangat diuji karena banyak hal eror
 Aku menggunakan AI juga pada hal ini karena ilmuku yang benar-benar terbatas. Namun aku selalu berusaha untuk memahami semua kode yang diberikan AI.
 
 
-## Minggu, 6 Des 2026 : Pengisian File Github 2
+## Minggu, 6 Des 2026 : Tahap Pengisian File Github 2
 
 **Keputusan :**
 
@@ -130,13 +130,13 @@ Mengisi file-file tersebut sangat menguras energiku, banyak hal juga yang aku ma
 Tentunya aku selalu dibantu dengan AI agar dapat meringankan bebanku selama mengerjakan project ini.
     
 
-## Senin, 7 Des 2026 : Pengecekan Kode dan Pembuatan Skrip Video
+## Senin, 7 Des 2026 : Tahap Pengecekan Kode dan Pembuatan Skrip Video
 
 **Keputusan :**
 
-Hari ini aku mengecek semua kode-kode yang telah aku buat pada hari-hari sebelumnya untuk persiapan presentasi pada esok hari agar tidak lagi kode yang eror. Aku mengecek kodenya dengan cara memberikan input-input random pada kode ku lalu mengecek outputnya, jika ada masalah aku langsung memperbaikinya.
+Hari ini aku mengecek semua kode-kode yang telah aku buat pada hari-hari sebelumnya untuk persiapan presentasi pada esok hari agar tidak ada lagi kode yang eror. Aku mengecek kodenya dengan cara memberikan input-input random pada kode ku lalu mengecek outputnya, jika ada masalah aku langsung memperbaikinya.
 
-## Selasa, 8 Des 2026 : Pembuatan Video dan Pengimputan Kode Final
+## Selasa, 8 Des 2026 : Tahap Pembuatan Video dan Pengimputan Kode Final
 
 **Keputusan :**
 

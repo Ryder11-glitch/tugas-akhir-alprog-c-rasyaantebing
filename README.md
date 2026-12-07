@@ -311,7 +311,7 @@ Lengkapi tautan berikut setelah berkas dan video tersedia.
 * [Pengujian](docs/pengujian.md)
 * [Catatan proses](docs/catatan-proses.md)
 * [Penggunaan AI](docs/penggunaan-ai.md)
-* [Video presentasi](Masukkan tautan video di sini\)
+* [Video presentasi]https://www.instagram.com/reel/DgonlRDhgcr/?dmpr=MW8wbDhwczhpaHJjbQ==
 
 
 ## 11. Keterbatasan dan Pengembangan

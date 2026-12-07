@@ -56,7 +56,6 @@ Cara yang saya lakukan untuk memeriksa hasil bantuan AI adalah:
 
 ## 5. Kesimpulan
 
-Akibat keterbatasan ilmu saya, AI menjadi alat yang sangat saya andalkan pada saat pengerjaan projek ini.
-Projek ini pastinya tidak akan benar-benar selesai jika AI tidak membimbingku selama projek ini berjalan.
+Akibat keterbatasan ilmu saya, AI menjadi alat yang sangat saya andalkan pada saat pengerjaan projek ini.Projek ini pastinya tidak akan benar-benar selesai jika AI tidak membimbingku selama projek ini berjalan.
 
-Banyak hal yang saya pelajari dari AI selama pengerjaan projek ini seperti hubungan antara struct, array, dan fungsi kemudian getchar
+Banyak hal yang saya pelajari dari AI selama pengerjaan projek ini seperti hubungan antara struct, array, dan fungsi kemudian ada kode yang sebelumnya aku belum pelajari seperti getchar dll.
