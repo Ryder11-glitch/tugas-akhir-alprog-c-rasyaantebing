@@ -1,3 +1,11 @@
+**Laporan Akhir Proyek**
+
+# Pengelola Data Resistor: Menyimpan dan Membaca Kode Warna serta Menghitung Rangkaian Seri dan Paralel
+
+Nama: Muhammad Rasya Antebing Mame
+Kelas: MKB 1B
+Mata kuliah: Algoritma dan Pemrograman C - Tugas Akhir Individu
+
 
 ## 1. Analisis Masalah
 Resistor merupakan komponen elektronika yang nilai hambatannya dapat
@@ -136,45 +144,47 @@ dan resistor yang dipilih dalam rangkaian.
 
 ## 6. Pembagian Fungsi
 
-  **Fungsi**                             **Tugas**
-  nilaiWarna()                      Mengubah warna gelang angka menjadi
+  **Fungsi**                                   **Tugas**
+  
+  nilaiWarna() ----------           Mengubah warna gelang angka menjadi
 digit 0--9.
 
-  nilaiToleransi()                  Mengubah warna gelang toleransi
+  nilaiToleransi()----------        Mengubah warna gelang toleransi
 menjadi persentase.
 
-  multiplier()                      Mengubah warna gelang pengali
+  multiplier()-----------------     Mengubah warna gelang pengali
 menjadi faktor pengali.
 
-  hitungResistor()                  Membaca warna dan menghitung nilai
+  hitungResistor()-------------     Membaca warna dan menghitung nilai
 resistor sesuai jumlah gelang.
 
-  hitungRentang()                   Menghitung nilai minimum dan
+  hitungRentang()--------------     Menghitung nilai minimum dan
 maksimum berdasarkan toleransi.
 
-  namaSudahAda()                    Memeriksa nama resistor yang sudah
+  namaSudahAda()---------------     Memeriksa nama resistor yang sudah
 tersimpan.
 
-  tampilkan()                       Menampilkan seluruh data resistor.
+  tampilkan()----------------       Menampilkan seluruh data resistor.
 
-  tampilkanSatu()                   Menampilkan ringkasan satu
+  tampilkanSatu()-------------      Menampilkan ringkasan satu
 resistor.
 
-  sorting()                         Mengurutkan data berdasarkan nilai
+  sorting()-------------------      Mengurutkan data berdasarkan nilai
 minimum.
 
-  cariNama()                        Mencari nama menggunakan
+  cariNama()-------------------     Mencari nama menggunakan
 strstr().
 
-  sudahDipilih()                    Memeriksa apakah resistor sudah
+  sudahDipilih()------------------- Memeriksa apakah resistor sudah
 dipilih untuk rangkaian.
 
-  pilihResistor()                   Mencari dan menambahkan resistor ke
+  pilihResistor()------------------- Mencari dan menambahkan resistor ke
 daftar pilihan rangkaian.
 
-  rangkaian()                       Mengatur pemilihan resistor dan
+  rangkaian()-------------------     Mengatur pemilihan resistor dan
 menghitung rangkaian seri/paralel.
-main()                            Menampilkan menu dan mengatur alur
+
+main() -------------------           Menampilkan menu dan mengatur alur
 program.
 
 ## 7. Alasan Memilih Algoritma
