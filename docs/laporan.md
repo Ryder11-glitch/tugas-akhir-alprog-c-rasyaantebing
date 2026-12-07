@@ -2,9 +2,11 @@
 
 # Pengelola Data Resistor: Menyimpan dan Membaca Kode Warna serta Menghitung Rangkaian Seri dan Paralel
 
-Nama: Muhammad Rasya Antebing Mame
-Kelas: MKB 1B
-Mata kuliah: Algoritma dan Pemrograman C - Tugas Akhir Individu
+**Nama: Muhammad Rasya Antebing Mame**
+
+**Kelas: MKB 1B**
+
+**Mata kuliah: Algoritma dan Pemrograman C - Tugas Akhir Individu**
 
 
 ## 1. Analisis Masalah
@@ -145,7 +147,7 @@ dan resistor yang dipilih dalam rangkaian.
 ## 6. Pembagian Fungsi
 
   **Fungsi**                                   **Tugas**
-  
+
   nilaiWarna() ----------           Mengubah warna gelang angka menjadi
 digit 0--9.
 
